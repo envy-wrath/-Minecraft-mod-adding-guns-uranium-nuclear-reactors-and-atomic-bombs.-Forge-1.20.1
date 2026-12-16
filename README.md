@@ -92,8 +92,8 @@ Put the same `.jar` in the `mods` folder of your Forge server, then restart it. 
 ## 🛠️ Building from source
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/minecraft-nuclear-and-gun-mod.git
-cd minecraft-nuclear-and-gun-mod
+git clone https://github.com/envy-wrath/-Minecraft-mod-adding-guns-uranium-nuclear-reactors-and-atomic-bombs.-Forge-1.20.1.git
+cd -Minecraft-mod-adding-guns-uranium-nuclear-reactors-and-atomic-bombs.-Forge-1.20.1
 
 # Windows
 gradlew build
@@ -120,8 +120,7 @@ To run the game in development mode:
 | `Unsupported class file version` | Your Java version is too old: install Java 17. |
 | Lag during explosions | Lower your render distance, or allocate more RAM in the launcher (Installation settings → JVM arguments → `-Xmx4G`). |
 | Conflict with another mod | Remove mods one by one to find the culprit, then open an [issue](../../issues). |
-| antivirus problem | just unactive it. |
-
+| antivirus showing up | just turn it off |
 ---
 
 ## 🤝 Contributing
